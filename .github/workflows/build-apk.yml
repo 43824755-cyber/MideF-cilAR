@@ -15,8 +15,12 @@ jobs:
           java-version: "17"
       - uses: android-actions/setup-android@v3
       - name: Compilar
-        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+        run: |
+          DIR=$(dirname "$(find . -name gradlew -not -path './.git/*' | head -1)")
+          cd "$DIR"
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: MideFacil-AR-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: "**/app/build/outputs/apk/debug/app-debug.apk"
