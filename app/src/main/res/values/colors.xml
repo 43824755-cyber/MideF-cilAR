@@ -1,0 +1,9 @@
+<resources>
+    <color name="yellow">#FFF2C200</color>
+    <color name="black">#FF111111</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg">#FF121212</color>
+    <color name="card">#FF1E1E1E</color>
+    <color name="muted">#FFA3A39D</color>
+    <color name="red">#FFFF6B5E</color>
+</resources>
